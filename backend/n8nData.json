@@ -1,0 +1,128 @@
+{
+  "Service": [
+    {
+      "trainId": "T002",
+      "reason": "All certificates valid, FOB status active, high branding hours priority, mileage balanced",
+      "track": "Platform 1",
+      "departure": "06:00"
+    },
+    {
+      "trainId": "T004",
+      "reason": "All certificates valid, FOB status active, high branding hours priority, mileage balanced",
+      "track": "Platform 2",
+      "departure": "06:05"
+    },
+    {
+      "trainId": "T006",
+      "reason": "All certificates valid, FOB status active, high branding hours priority, mileage balanced",
+      "track": "Platform 3",
+      "departure": "06:10"
+    },
+    {
+      "trainId": "T007",
+      "reason": "All certificates valid, FOB status active, high branding hours priority, mileage balanced",
+      "track": "Platform 4",
+      "departure": "06:15"
+    },
+    {
+      "trainId": "T011",
+      "reason": "All certificates valid, FOB status active, high branding hours priority, mileage balanced",
+      "track": "Platform 5",
+      "departure": "06:20"
+    },
+    {
+      "trainId": "T013",
+      "reason": "All certificates valid, FOB status active, branding hours reasonable, mileage moderate",
+      "track": "Platform 6",
+      "departure": "06:25"
+    },
+    {
+      "trainId": "T014",
+      "reason": "All certificates valid, FOB status active, branding hours high, mileage moderate",
+      "track": "Platform 7",
+      "departure": "06:30"
+    }
+  ],
+  "Standby": [
+    {
+      "trainId": "T001",
+      "reason": "All certificates valid, FOB status active, moderate branding hours, low mileage but not required in service now",
+      "track": "Stabling Track A",
+      "departure": "TBD"
+    },
+    {
+      "trainId": "T016",
+      "reason": "All certificates valid, FOB status active, branding hours good, but high mileage, moved to standby",
+      "track": "Stabling Track B",
+      "departure": "TBD"
+    },
+    {
+      "trainId": "T017",
+      "reason": "All certificates valid, FOB status active, high branding hours, high mileage moved to standby",
+      "track": "Stabling Track C",
+      "departure": "TBD"
+    },
+    {
+      "trainId": "T019",
+      "reason": "Fitness certificates valid but FOB status pending, considered operational but not in immediate service",
+      "track": "Stabling Track D",
+      "departure": "TBD"
+    }
+  ],
+  "Maintenance": [
+    {
+      "trainId": "T003",
+      "reason": "FOB status expired and fitness certificates expired, requires maintenance",
+      "track": "Maintenance Bay 1",
+      "departure": "N/A"
+    },
+    {
+      "trainId": "T005",
+      "reason": "FOB status pending, rolling stock and telecom certificates expired, requires maintenance",
+      "track": "Maintenance Bay 2",
+      "departure": "N/A"
+    },
+    {
+      "trainId": "T008",
+      "reason": "FOB status expired, fitness certificates expired, requires maintenance",
+      "track": "Maintenance Bay 3",
+      "departure": "N/A"
+    },
+    {
+      "trainId": "T009",
+      "reason": "FOB status active but very high mileage, but fitness certificates valid, no job cards; however moved to maintenance due to exceptional mileage",
+      "track": "Maintenance Bay 4",
+      "departure": "N/A"
+    },
+    {
+      "trainId": "T010",
+      "reason": "FOB status expired, certificates expired, requires maintenance",
+      "track": "Maintenance Bay 5",
+      "departure": "N/A"
+    },
+    {
+      "trainId": "T012",
+      "reason": "FOB status expired, requires maintenance due to expired certificates",
+      "track": "Maintenance Bay 6",
+      "departure": "N/A"
+    },
+    {
+      "trainId": "T015",
+      "reason": "FOB status expired, certificates expired, requires maintenance",
+      "track": "Maintenance Bay 7",
+      "departure": "N/A"
+    },
+    {
+      "trainId": "T018",
+      "reason": "FOB status expired and certificates expired, requires maintenance",
+      "track": "Maintenance Bay 8",
+      "departure": "N/A"
+    },
+    {
+      "trainId": "T020",
+      "reason": "FOB status expired despite valid certificates, requires maintenance",
+      "track": "Maintenance Bay 9",
+      "departure": "N/A"
+    }
+  ]
+}
